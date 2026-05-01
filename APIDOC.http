@@ -1,0 +1,11 @@
+#api call for create user
+###
+POST http://127.0.0.1:8000/signup/
+Content-Type: application/json
+
+{
+    "username":"test",
+    "email":"test@gmail.com",
+    "password":"test@123"
+
+}
